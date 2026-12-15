@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <script>document.documentElement.classList.add('js');</script>
+  <script>document.documentElement.classList.add('js');document.documentElement.setAttribute('data-view',location.hash.replace(/^#\/?/,'')||'home');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trinidad Borrell · AI Safety, Deep Learning & Computational Neuroscience</title>
@@ -16,96 +16,36 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/css/site.css?v=7">
+  <link rel="stylesheet" href="assets/css/site.css?v=14">
 </head>
 <body>
+<div class="sheet">
 
   <!-- ============ Header ============ -->
   <header class="site-header" id="site-header">
     <div class="container nav">
-      <a class="brand" href="#top">Trinidad <span>Borrell</span></a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#teaching">Teaching</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#talks">Talks &amp; Grants</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <a class="brand" href="#/" aria-label="Trinidad Borrell, home">Trinidad<span>Borrell.</span></a>
     </div>
   </header>
+  <a class="nav-cta" href="#/contact">Contact me</a>
 
   <main id="top">
 
-    <!-- ============ Hero ============ -->
-    <section class="hero container" style="border-top:0;">
-      <div class="hero-grid">
-        <div class="hero-text reveal">
-          <span class="hero-eyebrow"><span class="dot"></span> Open to research collaborations</span>
-          <h1>Trinidad <em>Borrell</em></h1>
-          <p class="role">PhD Candidate · AI Safety, Deep Learning &amp; Computational Neuroscience</p>
-          <p class="blurb">I'm a physicist turned neuroscientist and deep learning researcher at the Paris Brain Institute and Forschungszentrum Jülich, working across mechanistic interpretability, AI safety, and foundation models for the human brain.</p>
-
-          <p class="blurb-link"><a href="#testimonials">See what people I&rsquo;ve worked with, taught, or mentored say about me <span aria-hidden="true">&rarr;</span></a></p>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="assets/download/Borrell_Trinidad_CV__October-updated.pdf" download>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-              Download CV
-            </a>
-            <a class="btn btn-ghost" href="#publications">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11M4 10h11M4 15h7"/><path d="M18 8v9m0 0l3-3m-3 3l-3-3"/></svg>
-              View publications
-            </a>
-          </div>
-
-          <div class="hero-socials">
-            <a class="icon-btn" href="mailto:triniborrell@gmail.com" aria-label="Email" title="Email">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            </a>
-            <a class="icon-btn" href="https://github.com/trinidadBorrell" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.48v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.48A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg>
-            </a>
-            <a class="icon-btn" href="https://linkedin.com/in/trinidad-borrell" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-portrait reveal">
-          <figure class="hero-figure" aria-label="Generative constellation of linked nodes, evoking neural and cosmic networks">
-            <svg viewBox="0 0 340 368" role="img" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="figBg" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#1a2142"/>
-                  <stop offset="100%" stop-color="#0f1329"/>
-                </linearGradient>
-                <radialGradient id="figGlowA" cx="80%" cy="8%" r="75%">
-                  <stop offset="0%" stop-color="#8098f0" stop-opacity="0.42"/>
-                  <stop offset="60%" stop-color="#8098f0" stop-opacity="0"/>
-                </radialGradient>
-                <radialGradient id="figGlowB" cx="6%" cy="98%" r="70%">
-                  <stop offset="0%" stop-color="#4fd0e6" stop-opacity="0.30"/>
-                  <stop offset="60%" stop-color="#4fd0e6" stop-opacity="0"/>
-                </radialGradient>
-                <radialGradient id="figCursor" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="#7ee0f0" stop-opacity="0.30"/>
-                  <stop offset="45%" stop-color="#8098f0" stop-opacity="0.13"/>
-                  <stop offset="100%" stop-color="#8098f0" stop-opacity="0"/>
-                </radialGradient>
-              </defs>
-              <rect x="0" y="0" width="340" height="368" fill="url(#figBg)"/>
-              <rect x="0" y="0" width="340" height="368" fill="url(#figGlowA)"/>
-              <rect x="0" y="0" width="340" height="368" fill="url(#figGlowB)"/>
-              <circle class="fig-halo" cx="170" cy="184" r="118" fill="url(#figCursor)"/>
-              <g class="fig-edges">
+    <!-- ============ Hero / index page ============ -->
+    <section class="hero">
+      <div class="hero-panel">
+        <figure class="hero-figure" aria-label="Generative constellation of linked nodes, evoking neural and cosmic networks">
+          <svg viewBox="0 0 340 368" role="img" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="figCursor" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle class="fig-halo" cx="170" cy="184" r="118" fill="url(#figCursor)"/>
+            <g class="fig-edges">
       <line class="edge edge--hl" x1="119.3" y1="73.7" x2="46.1" y2="54.7"/>
       <line class="edge edge--hl" x1="119.3" y1="73.7" x2="61.7" y2="96.5"/>
       <line class="edge edge--hl" x1="119.3" y1="73.7" x2="178.1" y2="72.3"/>
@@ -191,15 +131,45 @@
       <circle class="node" cx="311.1" cy="289.1" r="2.7" style="--d:2.86s;--t:5.31s"/>
       <circle class="node" cx="125.9" cy="31.7" r="2.7" style="--d:1.56s;--t:3.98s"/>
               </g>
-            </svg>
-          </figure>
-        </div>
+          </svg>
+        </figure>
       </div>
 
-      <div class="stats reveal">
-        <div class="stat"><div class="num"><em>6</em></div><div class="lbl">Papers &amp; preprints</div></div>
-        <div class="stat"><div class="num">ICML · NeurIPS · OHBM · Khipu</div><div class="lbl">Venues &amp; conferences</div></div>
-        <div class="stat"><div class="num">Paris · Jülich</div><div class="lbl">Currently based between</div></div>
+      <div class="hero-main">
+        <div class="hero-intro">
+        <p class="hero-eyebrow"><span aria-hidden="true">{</span> <span class="dot"></span> Open to research collaborations <span aria-hidden="true">}</span></p>
+
+        <h1 aria-label="Trinidad Borrell">
+          <span aria-hidden="true">Trinidad</span>
+          <span aria-hidden="true">B<svg class="star-o" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M50 0a50 50 0 1 1 0 100A50 50 0 0 1 50 0Zm0 17c3 21 12 30 33 33-21 3-30 12-33 33-3-21-12-30-33-33 21-3 30-12 33-33Z"/></svg>rrell</span>
+        </h1>
+
+        <p class="hero-statement role">PhD Candidate.<span class="gap"></span>AI Safety, Deep Learning &amp; Computational Neuroscience.</p>
+        <p class="blurb">I'm a physicist turned neuroscientist and deep learning researcher at the Paris Brain Institute and Forschungszentrum Jülich, working across mechanistic interpretability, AI safety, and foundation models for the human brain.</p>
+        <p class="blurb-link"><a href="#/testimonials">See what people I&rsquo;ve worked with, taught, or mentored say about me <span aria-hidden="true">&rarr;</span></a></p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="assets/download/Borrell_Trinidad_CV__October-updated.pdf" download>Download CV</a>
+          <div class="hero-socials">
+              <a class="icon-btn" href="mailto:triniborrell@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+              <a class="icon-btn" href="https://github.com/trinidadBorrell" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.48v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.34 9.34 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.48A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg></a>
+              <a class="icon-btn" href="https://linkedin.com/in/trinidad-borrell" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+            </div>
+        </div>
+        </div>
+
+        <nav class="index" aria-label="Index">
+          <p class="overline">Index</p>
+          <ol>
+            <li><a href="#/about"><span class="i-num">01</span><span class="i-name">About</span><span class="i-desc">From physics to AI safety</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="#/publications"><span class="i-num">02</span><span class="i-name">Publications</span><span class="i-desc">Selected papers</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="#/experience"><span class="i-num">03</span><span class="i-name">Experience</span><span class="i-desc">Research &amp; engineering</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="#/teaching"><span class="i-num">04</span><span class="i-name">Teaching</span><span class="i-desc">Teaching &amp; mentoring</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="#/testimonials"><span class="i-num">05</span><span class="i-name">Testimonials</span><span class="i-desc">What people have to say about me</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="#/talks"><span class="i-num">06</span><span class="i-name">Talks &amp; Grants</span><span class="i-desc">Talks, posters &amp; grants</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="#/contact"><span class="i-num">07</span><span class="i-name">Contact</span><span class="i-desc">Let&rsquo;s get in touch</span><span class="i-arrow" aria-hidden="true">&rarr;</span></a></li>
+          </ol>
+        </nav>
       </div>
     </section>
 
@@ -229,6 +199,69 @@
             </div>
           </div>
         </div>
+
+        <div class="section-head subhead reveal">
+          <p class="overline">Education</p>
+        </div>
+        <div class="grid cols-2">
+          <div class="card reveal">
+            <div class="date">Sept 2025 – Present</div>
+            <h3>PhD Candidate in Neuroscience</h3>
+            <div class="sub">Sorbonne Université</div>
+            <div class="place">Paris, France</div>
+          </div>
+          <div class="card reveal">
+            <div class="date">Mar 2019 – Mar 2025</div>
+            <h3>Licentiate in Physics</h3>
+            <div class="sub">University of Buenos Aires · equivalent to a combined BSc + MSc</div>
+            <div class="place">Buenos Aires, Argentina</div>
+            <span class="badge">GPA 9.4 / 10</span>
+          </div>
+        </div>
+
+        <div class="section-head subhead reveal">
+          <p class="overline">Skills</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>AI / ML</h3>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">PyTorch</span>
+              <span class="chip">HuggingFace</span>
+              <span class="chip">Time-series foundation models</span>
+              <span class="chip">Fine-tuning &amp; evaluation</span>
+              <span class="chip">Mechanistic interpretability</span>
+              <span class="chip">LLMs &amp; Transformers</span>
+              <span class="chip">RAG</span>
+              <span class="chip">LangGraph · LangChain</span>
+              <span class="chip">CNNs &amp; GNNs</span>
+              <span class="chip">Agentic engineering</span>
+              <span class="chip">FastAPI · Scikit-learn</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Data &amp; Infrastructure</h3>
+            <div class="chips">
+              <span class="chip">Pandas · NumPy</span>
+              <span class="chip">SQL</span>
+              <span class="chip">MongoDB</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Git · GitHub</span>
+              <span class="chip">HTCondor (HPC)</span>
+              <span class="chip">Plotly</span>
+              <span class="chip">Seaborn · Matplotlib</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Languages (spoken)</h3>
+            <div class="chips">
+              <span class="chip cyan">Spanish · Native</span>
+              <span class="chip cyan">English · TOEFL iBT 106</span>
+              <span class="chip cyan">French · DELF B1 (78)</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -247,6 +280,7 @@
               <div class="pub-venue">NeurIPS 2026</div>
               <div class="pub-sub">Brain &amp; Body Workshop</div>
               <div class="pub-year">2026</div>
+              <span class="badge">Spotlight</span>
             </div>
             <div>
               <h3 class="pub-title">The Platonic Brain: Representational Convergence in EEG Foundation Models</h3>
@@ -455,31 +489,6 @@
       </div>
     </section>
 
-    <!-- ============ Education ============ -->
-    <section id="education">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="overline">Education</p>
-          <h2>Academic background</h2>
-        </div>
-        <div class="grid cols-2">
-          <div class="card reveal">
-            <div class="date">Sept 2025 – Present</div>
-            <h3>PhD Candidate in Neuroscience</h3>
-            <div class="sub">Sorbonne Université</div>
-            <div class="place">Paris, France</div>
-          </div>
-          <div class="card reveal">
-            <div class="date">Mar 2019 – Mar 2025</div>
-            <h3>Licentiate in Physics</h3>
-            <div class="sub">University of Buenos Aires · equivalent to a combined BSc + MSc</div>
-            <div class="place">Buenos Aires, Argentina</div>
-            <span class="badge">GPA 9.4 / 10</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ Talks & Grants ============ -->
     <section id="talks">
       <div class="container">
@@ -489,6 +498,13 @@
         </div>
 
         <div class="grid cols-3">
+          <div class="card reveal">
+            <div class="date">Dec 2026</div>
+            <h3>NeurIPS 2026</h3>
+            <div class="sub">The Platonic Brain: Representational Convergence in EEG Foundation Models &middot; Brain &amp; Body Workshop &middot; presented by Giovanni Marraffini</div>
+            <div class="place">Sydney, Australia</div>
+            <span class="badge">Talk &middot; Spotlight</span>
+          </div>
           <div class="card reveal">
             <div class="date">Aug 2026</div>
             <h3><a href="https://www.youtube.com/watch?v=w8VF4Y5fIgg" target="_blank" rel="noopener">UCAB Machine Learning Seminar Series</a></h3>
@@ -537,6 +553,7 @@
           <p class="overline">Grants &amp; scholarships</p>
         </div>
         <div class="grants">
+          <div class="grant reveal"><span class="g-name">NeurIPS 2026 &middot; Brain &amp; Body Workshop</span><span class="g-desc">Travel Grant &middot; Spotlight talk</span></div>
           <div class="grant reveal"><span class="g-name"><a href="https://bluedot.org/programs/rapid-grants" target="_blank" rel="noopener">BlueDot Rapid Grant</a></span><span class="g-desc">ICML 2026 Full Travel Grant</span></div>
           <div class="grant reveal"><span class="g-name"><a href="https://www.iliad.ac/intensive" target="_blank" rel="noopener">Iliad Intensive 2026</a></span><span class="g-desc">Full Travel Grant &amp; Scholarship</span></div>
           <div class="grant reveal"><span class="g-name"><a href="https://bluedot.org/programs/rapid-grants" target="_blank" rel="noopener">BlueDot Rapid Grant</a></span><span class="g-desc">Compute Grant</span></div>
@@ -549,62 +566,14 @@
       </div>
     </section>
 
-    <!-- ============ Skills ============ -->
-    <section id="skills">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="overline">Skills</p>
-          <h2>Technologies &amp; tools</h2>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-group reveal">
-            <h3>AI / ML</h3>
-            <div class="chips">
-              <span class="chip">Python</span>
-              <span class="chip">PyTorch</span>
-              <span class="chip">HuggingFace</span>
-              <span class="chip">Time-series foundation models</span>
-              <span class="chip">Fine-tuning &amp; evaluation</span>
-              <span class="chip">Mechanistic interpretability</span>
-              <span class="chip">LLMs &amp; Transformers</span>
-              <span class="chip">RAG</span>
-              <span class="chip">LangGraph · LangChain</span>
-              <span class="chip">CNNs &amp; GNNs</span>
-              <span class="chip">Agentic engineering</span>
-              <span class="chip">FastAPI · Scikit-learn</span>
-            </div>
-          </div>
-          <div class="skill-group reveal">
-            <h3>Data &amp; Infrastructure</h3>
-            <div class="chips">
-              <span class="chip">Pandas · NumPy</span>
-              <span class="chip">SQL</span>
-              <span class="chip">MongoDB</span>
-              <span class="chip">Docker</span>
-              <span class="chip">Git · GitHub</span>
-              <span class="chip">HTCondor (HPC)</span>
-              <span class="chip">Plotly</span>
-              <span class="chip">Seaborn · Matplotlib</span>
-            </div>
-          </div>
-          <div class="skill-group reveal">
-            <h3>Languages (spoken)</h3>
-            <div class="chips">
-              <span class="chip cyan">Spanish · Native</span>
-              <span class="chip cyan">English · TOEFL iBT 106</span>
-              <span class="chip cyan">French · DELF B1 (78)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ Contact ============ -->
     <section id="contact" class="contact">
       <div class="container contact-inner">
-        <div class="reveal">
+        <div class="section-head reveal">
           <p class="overline">Contact</p>
           <h2>Let's get in touch</h2>
+        </div>
+        <div class="reveal contact-body">
           <p>Open to research collaborations, AI safety work, and interesting problems at the intersection of deep learning and the brain. The fastest way to reach me is by email.</p>
           <div class="contact-actions">
             <a class="btn btn-primary" href="mailto:triniborrell@gmail.com">
@@ -638,26 +607,46 @@
     </div>
   </footer>
 
+</div><!-- /.sheet -->
+
+  <!-- ============ Dock (section pages) ============ -->
+  <nav class="dock" id="dock" aria-label="Sections">
+    <ul>
+      <li><a class="dock-top" href="#/">&larr; Index</a></li>
+      <li><a href="#/about">About</a></li>
+      <li><a href="#/publications">Publications</a></li>
+      <li><a href="#/experience">Experience</a></li>
+      <li><a href="#/teaching">Teaching</a></li>
+      <li><a href="#/testimonials">Testimonials</a></li>
+      <li><a href="#/talks">Talks &amp; Grants</a></li>
+      <li><a href="#/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="cursor-glow cursor-glow--a" aria-hidden="true"></div>
+  <div class="cursor-glow cursor-glow--b" aria-hidden="true"></div>
+
   <!-- ============ Scripts ============ -->
   <script>
     (function () {
-      var header = document.getElementById('site-header');
-      var toggle = document.getElementById('nav-toggle');
-      var links  = document.getElementById('nav-links');
-      var navAnchors = Array.prototype.slice.call(links.querySelectorAll('a'));
+      var root = document.documentElement;
+      var dock = document.getElementById('dock');
+      var dockList = dock.querySelector('ul');
+      var navAnchors = Array.prototype.slice.call(dock.querySelectorAll('a:not(.dock-top)'));
+      var sections = navAnchors.map(function (a) { return document.getElementById(a.getAttribute('href').replace(/^#\/?/, '')); });
+      var ids = sections.map(function (s) { return s.id; });
+      var names = navAnchors.map(function (a) { return a.textContent; });
+      var baseTitle = document.title;
 
-      // sticky header shadow
-      var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
-      onScroll();
-      window.addEventListener('scroll', onScroll, { passive: true });
-
-      // mobile menu
-      toggle.addEventListener('click', function () {
-        var open = links.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      navAnchors.forEach(function (a) {
-        a.addEventListener('click', function () { links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+      // prev / index / next links at the foot of every section page
+      sections.forEach(function (sec, i) {
+        var nav = document.createElement('nav');
+        nav.className = 'pager';
+        nav.setAttribute('aria-label', 'Section navigation');
+        var prev = i > 0 ? '<a class="pager-prev" href="#/' + ids[i - 1] + '"><span>&larr; Previous</span><strong>' + names[i - 1] + '</strong></a>' : '<span></span>';
+        var next = i < ids.length - 1 ? '<a class="pager-next" href="#/' + ids[i + 1] + '"><span>Next &rarr;</span><strong>' + names[i + 1] + '</strong></a>' : '<span></span>';
+        nav.innerHTML = prev + '<a class="pager-index" href="#/">Index</a>' + next;
+        (sec.querySelector('.container') || sec).appendChild(nav);
       });
 
       // reveal on scroll
@@ -665,24 +654,93 @@
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (entries) {
           entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        }, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
         reveals.forEach(function (el) { io.observe(el); });
       } else {
         reveals.forEach(function (el) { el.classList.add('in'); });
       }
 
-      // active nav link via section observation
-      var sections = navAnchors.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
-      if ('IntersectionObserver' in window) {
-        var spy = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) {
-              navAnchors.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
-            }
-          });
-        }, { rootMargin: '-45% 0px -50% 0px' });
-        sections.forEach(function (s) { spy.observe(s); });
+      // one view at a time: the index page, or a single section
+      function route() {
+        var id = (location.hash || '').replace(/^#\/?/, '');
+        if (id === 'education' || id === 'skills') id = 'about';
+        var idx = ids.indexOf(id);
+        var view = idx === -1 ? 'home' : id;
+        root.setAttribute('data-view', view);
+        sections.forEach(function (s) { s.classList.toggle('current', s.id === view); });
+        navAnchors.forEach(function (a, i) {
+          var on = i === idx;
+          a.classList.toggle('active', on);
+          if (on) { a.setAttribute('aria-current', 'page'); dockList.scrollLeft = a.offsetLeft - (dockList.clientWidth - a.offsetWidth) / 2; }
+          else a.removeAttribute('aria-current');
+        });
+        document.title = idx === -1 ? baseTitle : names[idx] + ' · Trinidad Borrell';
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
       }
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      window.addEventListener('hashchange', route);
+      window.addEventListener('load', function () { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); });
+      route();
+
+      // index page: shrink the content, if needed, so it always fits one screen
+      (function () {
+        var hero = document.querySelector('.hero');
+        var main = hero.querySelector('.hero-main');
+        var cols = [hero.querySelector('.hero-intro'), hero.querySelector('.index')];
+        var wide = window.matchMedia('(min-width: 1001px)');
+        function fit() {
+          cols.forEach(function (c) { c.style.zoom = ''; });
+          if (!wide.matches || root.getAttribute('data-view') !== 'home') return;
+          var cs = getComputedStyle(main);
+          var avail = hero.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+          function need() { return Math.max(cols[0].getBoundingClientRect().height, cols[1].getBoundingClientRect().height); }
+          if (need() <= avail + 0.5) return;
+          // largest zoom that still fits (text reflows as it shrinks, so search rather than divide)
+          var lo = 0.4, hi = 1;
+          for (var pass = 0; pass < 8; pass++) {
+            var mid = (lo + hi) / 2;
+            cols.forEach(function (c) { c.style.zoom = mid.toFixed(3); });
+            if (need() <= avail + 0.5) lo = mid; else hi = mid;
+          }
+          cols.forEach(function (c) { c.style.zoom = lo.toFixed(3); });
+        }
+        window.fitIndex = fit;
+        window.addEventListener('resize', fit);
+        window.addEventListener('load', fit);
+        window.addEventListener('hashchange', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+        fit();
+      })();
+
+      // cursor glow: two soft blobs that trail the pointer at different speeds
+      (function () {
+        var blobs = Array.prototype.slice.call(document.querySelectorAll('.cursor-glow'));
+        if (!blobs.length) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+        var ease = [0.085, 0.045];
+        var pos = blobs.map(function () { return { x: 0, y: 0 }; });
+        var tx = 0, ty = 0, raf = null, started = false;
+        function tick() {
+          raf = null;
+          var moving = false;
+          blobs.forEach(function (el, i) {
+            var p = pos[i];
+            p.x += (tx - p.x) * ease[i]; p.y += (ty - p.y) * ease[i];
+            el.style.translate = p.x.toFixed(1) + 'px ' + p.y.toFixed(1) + 'px';
+            if (Math.abs(tx - p.x) > 0.3 || Math.abs(ty - p.y) > 0.3) moving = true;
+          });
+          if (moving) raf = requestAnimationFrame(tick);
+        }
+        window.addEventListener('pointermove', function (ev) {
+          if (ev.pointerType && ev.pointerType !== 'mouse') return;
+          tx = ev.clientX; ty = ev.clientY;
+          if (!started) { started = true; pos.forEach(function (p) { p.x = tx; p.y = ty; }); }
+          root.classList.add('glow-on');
+          if (!raf) raf = requestAnimationFrame(tick);
+        }, { passive: true });
+        root.addEventListener('pointerleave', function () { root.classList.remove('glow-on'); });
+      })();
 
       // hero constellation: nodes drift away from and light up near the pointer
       (function () {
@@ -775,7 +833,7 @@
             e.el.setAttribute('y2', (b.y + b.dy).toFixed(2));
             var ef = a.f > b.f ? a.f : b.f;
             if (ef > 0.05) {
-              e.el.style.stroke = 'rgba(126, 224, 240, ' + (0.30 + ef * 0.55).toFixed(3) + ')';
+              e.el.style.stroke = 'rgba(255, 255, 255, ' + (0.30 + ef * 0.55).toFixed(3) + ')';
               e.el.style.strokeWidth = (0.85 + ef * 1.15).toFixed(2);
               e.lit = true;
             } else if (e.lit) {
