@@ -289,6 +289,9 @@ main > section[id] { padding: clamp(48px, 6cqw, 96px) 0 clamp(64px, 7cqw, 110px)
 .tl-top { display: contents; }
 .tl-item > *, .tl-top > * { grid-column: 2; }
 .tl-date { grid-column: 1; grid-row: 1; font-family: var(--font-mono); font-size: 12.5px; padding-top: .3em; }
+.tl-item > .tl-logos { grid-column: 1; grid-row: 2 / span 3; align-self: start; display: flex; gap: 8px; margin-top: 12px; }
+.tl-logos img { width: 48px; height: 48px; padding: 6px; object-fit: contain; background: #f4f3ec; border: 1px solid var(--line); filter: grayscale(1); transition: filter .3s ease; }
+.tl-item:hover .tl-logos img { filter: none; }
 .tl-role { grid-row: 1; font-size: clamp(18px, 1.55cqw, 24px); font-weight: 650; letter-spacing: -.02em; line-height: 1.12; }
 .tl-org { margin-top: 6px; font-size: 15px; font-weight: 500; }
 .tl-place { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); margin-top: 4px; }
@@ -297,7 +300,7 @@ main > section[id] { padding: clamp(48px, 6cqw, 96px) 0 clamp(64px, 7cqw, 110px)
 /* Testimonials */
 .quotes { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .quote { margin: 0; padding: clamp(24px, 3cqw, 48px); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
-.quote-wide { grid-column: 1 / -1; }
+.quote-wide, .quote-full { grid-column: 1 / -1; }
 .quote blockquote { margin: 0; font-family: var(--font-serif); font-size: clamp(20px, 1.6cqw, 25px); line-height: 1.22; letter-spacing: -.005em; }
 .quote blockquote::before { content: "“"; display: block; font-size: 2.6em; line-height: .6; margin-bottom: .1em; }
 .quote-wide blockquote { font-size: clamp(18px, 1.35cqw, 21px); line-height: 1.32; columns: 2 320px; column-gap: clamp(24px, 4cqw, 64px); }
@@ -480,6 +483,7 @@ main > section.contact { background: var(--ink); color: var(--paper-2); border-t
   .pub, .tl-item, .skill-group { grid-template-columns: 1fr; }
   .tl-item > *, .tl-top > *, .tl-date { grid-column: 1; grid-row: auto; }
   .tl-date { padding-top: 0; margin-top: 8px; color: var(--muted); }
+  .tl-item > .tl-logos { grid-column: 1; grid-row: auto; margin: 0 0 12px; }
   .grant { flex-direction: column; gap: 4px; }
   .g-desc { text-align: left; }
   .dock { left: 8px; right: 8px; transform: none; }
